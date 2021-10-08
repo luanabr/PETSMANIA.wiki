@@ -30,3 +30,6 @@ Requisitos Iniciais:
 
 Diagrama de Casos de Uso a partir dos requisitos iniciais
 ![](https://i.imgur.com/5vMdZmO.png)
+
+Especificação de Casos de Uso
+![](https://i.imgur.com/gdVaTRP.png)
