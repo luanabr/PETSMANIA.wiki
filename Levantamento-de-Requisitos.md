@@ -15,3 +15,6 @@ Requisitos Iniciais:
 1. O usuário cria um cadastro 
 2. O usuário pode criar uma nova publicação de cachorros e gatos abandonados/resgatados no site 
 4. O usuário pode pesquisar e filtrar as opções de gatos e cachorros do site
+
+
+![](imgur)
