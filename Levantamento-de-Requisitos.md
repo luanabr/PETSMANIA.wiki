@@ -17,4 +17,5 @@ Requisitos Iniciais:
 4. O usuário pode pesquisar e filtrar as opções de gatos e cachorros do site
 
 
-![](imgur)
+Diagrama de Casos de Uso a partir dos requisitos iniciais
+![](https://i.imgur.com/5vMdZmO.png)
