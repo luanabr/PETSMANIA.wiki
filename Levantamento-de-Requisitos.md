@@ -33,3 +33,4 @@ Diagrama de Casos de Uso a partir dos requisitos iniciais
 
 Especificação de Casos de Uso
 ![](https://i.imgur.com/gdVaTRP.png)
+![](https://i.imgur.com/rcGwFa6.png)
