@@ -4,7 +4,8 @@ Diagrama de Classe
 
 Especificação de Caso de Uso 
 
-![]()
+![](https://i.imgur.com/EwWXCfp.png)
+![](https://i.imgur.com/qlAV73K.png)
 
 Diagrama de Sequência do Caso de Uso
 
