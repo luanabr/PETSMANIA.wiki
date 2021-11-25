@@ -9,4 +9,4 @@ Especificação de Caso de Uso
 
 Diagrama de Sequência do Caso de Uso
 
-![]()
+![](https://i.imgur.com/X4sj1tB.png)
